@@ -105,7 +105,7 @@ export function Visit({ location, hours, studio }: { location: Location; hours: 
             <li>
               <span className="vf-ico">{Icon.meal}</span>
               <span>
-                <strong>Three meals</strong> cooked at the house
+                <strong>Breakfast</strong> included in 3 Days of Bliss
               </span>
             </li>
             <li>

@@ -12,7 +12,7 @@ const BEATS: { from: number; to: number; lines: string[]; place: "left" | "right
   { from: 18.8, to: 21.8, lines: ["Phones stay", "in the basket."], place: "left" },
   { from: 22.2, to: 27.0, lines: ["Yoga and pranayama,", "every day."], place: "right" },
   { from: 27.2, to: 30.4, lines: ["Vipassana:", "sitting in silence."], place: "left" },
-  { from: 30.8, to: 34.2, lines: ["Three meals a day,", "cooked at the house."], place: "right" },
+  { from: 30.8, to: 34.2, lines: ["Good company", "around one table."], place: "right" },
   { from: 34.6, to: 39.4, lines: ["Quiet walks", "under the pines."], place: "left" },
   // the last line never leaves: it holds whole at the end of the film and scrolls away with it
   { from: 40.4, to: FILM_SECONDS + 10, lines: ["Come home", "to divine peace."], place: "centre" },

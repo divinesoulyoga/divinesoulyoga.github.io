@@ -174,8 +174,8 @@ export const chapters: Chapter[] = [
     image: { src: "/images/chapter-sit.webp", alt: "A group meditating on cushions in front of tall windows", width: 1200, height: 600 },
   },
   {
-    title: "Eat and sleep at the house",
-    text: "Three meals a day are cooked at the farmhouse. Shared rooms, or a private room from €549.",
+    title: "Sleep at the house",
+    text: "Shared rooms, or a private room from €549. Breakfast is included in 3 Days of Bliss; lunch and dinner are not.",
     image: { src: "/images/chapter-stay.webp", alt: "A guest room with a double bed and garden window", width: 1600, height: 1067 },
   },
 ];
@@ -190,7 +190,7 @@ export const founderPortrait: ImageAsset = {
 export const navCards: NavCard[] = [
   { title: "YogVipassana", line: "4 days, from €299", href: "/#retreats", image: { src: "/images/retreats-group.webp", alt: "Retreat guests meditating in the hall", width: 1008, height: 756 } },
   { title: "3 Days of Bliss", line: "3 days, from €249", href: "/#retreats", image: { src: "/images/visit-farmhouse.webp", alt: "The thatched farmhouse across the lawn", width: 1596, height: 1064 } },
-  { title: "The farmhouse", line: "Rooms, hall and meals", href: "/#stay", image: { src: "/images/chapter-stay.webp", alt: "A guest room at the farmhouse", width: 1600, height: 1067 } },
+  { title: "The farmhouse", line: "Rooms, hall and garden", href: "/#stay", image: { src: "/images/chapter-stay.webp", alt: "A guest room at the farmhouse", width: 1600, height: 1067 } },
 ];
 
 export const videos: VideoItem[] = [

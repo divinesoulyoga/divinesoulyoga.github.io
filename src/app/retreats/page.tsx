@@ -11,7 +11,7 @@ import { siteService } from "@/services/site.service";
 export const metadata: Metadata = {
   title: "All retreat dates: YogVipassana and 3 Days of Bliss | Divine Soul Yoga",
   description:
-    "Every upcoming retreat at the farmhouse in Hollandsche Rading: YogVipassana (4 days, from €299) and 3 Days of Bliss (3 days, from €249), with nights, meals and daily practice included.",
+    "Every upcoming retreat at the farmhouse in Hollandsche Rading: YogVipassana (4 days, from €299) and 3 Days of Bliss (3 days, from €249), with nights and daily practice included.",
 };
 
 type Group = { slug: string; first: UpcomingRetreat; dates: UpcomingRetreat[] };
@@ -60,8 +60,8 @@ export default async function RetreatsPage() {
               All retreat <em>dates</em>
             </h1>
             <p className="ra-lead" data-reveal="">
-              {upcoming.length} upcoming retreats at the farmhouse in Hollandsche Rading. Every one includes the nights,
-              three meals a day and daily yoga, pranayama and meditation.
+              {upcoming.length} upcoming retreats at the farmhouse in Hollandsche Rading. Every one includes the nights
+              and daily practice. Breakfast is included in 3 Days of Bliss; lunch and dinner are not.
             </p>
             <nav className="ra-jump" aria-label="Programmes">
               {groups.map((g) => (

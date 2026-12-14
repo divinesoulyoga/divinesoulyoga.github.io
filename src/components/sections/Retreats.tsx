@@ -58,7 +58,7 @@ export function Retreats({ upcoming }: { upcoming: UpcomingRetreat[] }) {
           </h2>
           <span className="rt-head__rule" aria-hidden="true" />
           <p className="rt-head__lead" data-reveal="">
-            Every retreat includes the nights, three meals a day and daily yoga, pranayama and meditation.
+            Every retreat includes the nights and daily practice. Breakfast is included in 3 Days of Bliss; lunch and dinner are not.
           </p>
         </div>
 

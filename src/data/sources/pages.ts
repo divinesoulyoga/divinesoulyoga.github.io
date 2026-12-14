@@ -442,7 +442,7 @@ export const contentPages: ContentPage[] = [
       {
         type: "cta",
         heading: { t: "Your", em: "retreat" },
-        text: "Every upcoming date, with nights, meals and daily practice included.",
+        text: "Every upcoming date, with nights and daily practice included.",
         action: { label: "See all retreat dates", href: "/retreats" },
       },
     ],
@@ -468,7 +468,7 @@ export const contentPages: ContentPage[] = [
           { q: "Where are the retreats held?", a: "In a thatched farmhouse at Vuursche Dreef 48, Hollandsche Rading, in the forest near Utrecht. Parking is included for retreat guests." },
           { q: "I am a beginner. Can I join?", a: "Everyone is welcome. The holistic approach combines relaxation with a gentle level of exercise, and you practise as far as your body allows, so beginners can follow along easily." },
           { q: "Do I need a PCR or antigen test?", a: "No, no test is needed to visit the studio." },
-          { q: "What is included in a retreat?", a: "The nights, three meals a day, and daily yoga, pranayama and meditation." },
+          { q: "What is included in a retreat?", a: "The nights and the daily practice. 3 Days of Bliss also includes breakfast throughout and a cooking session; lunch and dinner are not included, and alcohol is not allowed." },
         ],
       },
       {
