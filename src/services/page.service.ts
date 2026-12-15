@@ -11,6 +11,7 @@ export const pageService = {
   },
   /** label and link of every page, in the order they are written */
   async getLinks() {
-    return (await pageRepository.getAll()).map((p) => ({ label: p.label, href: `/${p.slug}` }));
+    const pages = (await pageRepository.getAll()).map((p) => ({ label: p.label, href: `/${p.slug}` }));
+    return [...pages, { label: "Getting here", href: "/getting-here" }]; // its own route, not a content page
   },
 };

@@ -16,7 +16,7 @@ const Chev = () => (
  */
 export async function Header({ site, cards }: { site: SiteInfo; cards: NavCard[] }) {
   const [first, ...rest] = site.nav;
-  const pages = (await pageService.getLinks()).filter((p) => p.href !== "/privacy");
+  const pages = (await pageService.getLinks()).filter((p) => p.href !== "/privacy" && p.href !== "/getting-here"); // Getting here is in the main links
   return (
     <header className="nav">
       <span className="nav__progress" aria-hidden="true" />

@@ -32,7 +32,7 @@ export const site: SiteInfo = {
     { label: "Classes", href: "/#classes" },
     { label: "Teachers", href: "/#teachers" },
     { label: "Films", href: "/#films" },
-    { label: "Visit", href: "/#visit" },
+    { label: "Getting here", href: "/getting-here" },
   ],
 };
 

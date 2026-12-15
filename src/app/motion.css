@@ -2854,8 +2854,14 @@ header.nav .nav__menu {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 28px;
-  padding-block: 8px 28px;
+  margin-top: var(--s-7);
+  padding-block: var(--s-6) 0;
+  border-top: 1px solid rgb(255 248 241 / 0.16);
   font-size: 15px;
+}
+/* the links have their own row now: the copyright follows them at an even step, not after a gap */
+:root[data-type] footer.sm > .wrap.sm-close__legal {
+  margin-top: var(--s-7);
 }
 /* a phone: the closed bar is the name and the menu button; "Book a retreat" lives in the menu */
 @media (max-width: 1023px) {
