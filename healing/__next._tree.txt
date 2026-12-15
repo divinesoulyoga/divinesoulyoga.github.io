@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1tcwkdh_yhs_n.css","style"]
+:HL["/_next/static/chunks/1tto18q-x9jni.css","style"]
 :HL["/_next/static/chunks/3sc5cknf3pwny.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..600&family=Figtree:wght@400..600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Instrument+Serif:ital@0;1&family=DM+Serif+Display:ital@0;1&display=swap","style"]
 :HL["/assets/system.css","style"]
@@ -18,4 +18,4 @@
 :HL["/assets/icons/youtube.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"healing","s":["getting-here","retreats"]},"h":96,"c":"$Q2"}]]
-0:{"b":"ele_c9APwh1NFhoIUPa3Y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"D92hHpiAH2mcx0pGYUn2J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
